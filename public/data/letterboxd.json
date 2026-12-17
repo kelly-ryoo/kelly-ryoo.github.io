@@ -1,6 +1,6 @@
 {
   "source": "Letterboxd",
-  "syncedAt": "2026-10-08T16:25:53.537165+00:00",
+  "syncedAt": "2026-12-17T15:59:27.504150+00:00",
   "films": [
     {
       "title": "Just Like Weather, 1986 - ★★½",
@@ -71,69 +71,6 @@
       "guid": "letterboxd-review-1528214365",
       "thumbnail": "https://a.ltrbxd.com/resized/film-poster/1/3/9/2/3/7/0/1392370-ghost-school-2025-0-600-0-900-crop.jpg?v=41493c69d2",
       "tag": "SFFILM Festival 2026"
-    },
-    {
-      "title": "Hair, Paper, Water..., 2025 - ★★",
-      "link": "https://letterboxd.com/jerryryoo/film/hair-paper-water/",
-      "guid": "letterboxd-review-1528213482",
-      "thumbnail": "https://a.ltrbxd.com/resized/film-poster/1/3/8/6/3/6/4/1386364-hair-paper-water-0-600-0-900-crop.jpg?v=0fc61c1d0e",
-      "tag": "SFFILM Festival 2026"
-    },
-    {
-      "title": "Renoir, 2025 - ★★★",
-      "link": "https://letterboxd.com/jerryryoo/film/renoir-2025/",
-      "guid": "letterboxd-review-1528210658",
-      "thumbnail": "https://a.ltrbxd.com/resized/film-poster/1/2/7/7/0/2/8/1277028-renoir-2025-0-600-0-900-crop.jpg?v=b5891a8ba6",
-      "tag": "SFFILM Festival 2026"
-    },
-    {
-      "title": "Late Fame, 2025 - ★★★½",
-      "link": "https://letterboxd.com/jerryryoo/film/late-fame/",
-      "guid": "letterboxd-review-1528209338",
-      "thumbnail": "https://a.ltrbxd.com/resized/film-poster/1/1/6/9/2/1/0/1169210-late-fame-0-600-0-900-crop.jpg?v=6ef3c974be",
-      "tag": "SFFILM Festival 2026"
-    },
-    {
-      "title": "Sudan, Remember Us, 2024 - ★★★",
-      "link": "https://letterboxd.com/jerryryoo/film/sudan-remember-us/",
-      "guid": "letterboxd-review-1528205207",
-      "thumbnail": "https://a.ltrbxd.com/resized/film-poster/1/1/9/9/5/2/2/1199522-sudan-remember-us-0-600-0-900-crop.jpg?v=ab955d9935",
-      "tag": "SFFILM Festival 2025"
-    },
-    {
-      "title": "The Track, 2025 - ★★★★½",
-      "link": "https://letterboxd.com/jerryryoo/film/the-track-2025/",
-      "guid": "letterboxd-review-1528204212",
-      "thumbnail": "https://a.ltrbxd.com/resized/film-poster/1/3/0/9/1/9/0/1309190-the-track-2025-0-600-0-900-crop.jpg?v=294b6ef46b",
-      "tag": "SFFILM Festival 2025"
-    },
-    {
-      "title": "A Day in the Life of Jo: Chapter Phaedra, 2026 - ★★★",
-      "link": "https://letterboxd.com/jerryryoo/film/a-day-in-the-life-of-jo-chapter-phaedra/",
-      "guid": "letterboxd-review-1527939326",
-      "thumbnail": "https://a.ltrbxd.com/resized/film-poster/1/3/8/6/8/1/0/1386810-a-day-in-the-life-of-jo-chapter-phaedra-0-600-0-900-crop.jpg?v=a183ab2e0b",
-      "tag": "NYFF 2026"
-    },
-    {
-      "title": "All That's Left of You, 2025 - ★★★★★",
-      "link": "https://letterboxd.com/jerryryoo/film/all-thats-left-of-you/",
-      "guid": "letterboxd-review-1527929252",
-      "thumbnail": "https://a.ltrbxd.com/resized/film-poster/1/1/0/3/5/7/6/1103576-all-thats-left-of-you-0-600-0-900-crop.jpg?v=934acb8416",
-      "tag": "SFFILM Festival 2025"
-    },
-    {
-      "title": "Bophana: A Cambodian Tragedy, 1996",
-      "link": "https://letterboxd.com/jerryryoo/film/bophana-a-cambodian-tragedy/",
-      "guid": "letterboxd-watch-472624983",
-      "thumbnail": "https://a.ltrbxd.com/resized/film-poster/2/3/6/9/3/6/236936-bophana-a-cambodian-tragedy-0-600-0-900-crop.jpg?v=e6a6a1b229",
-      "tag": ""
-    },
-    {
-      "title": "Manta Ray, 2018 - ★★★★★",
-      "link": "https://letterboxd.com/jerryryoo/film/manta-ray/",
-      "guid": "letterboxd-review-472618544",
-      "thumbnail": "https://a.ltrbxd.com/resized/film-poster/4/6/8/0/8/6/468086-manta-ray-0-600-0-900-crop.jpg?v=ce11acd2dd",
-      "tag": ""
     }
   ]
 }
